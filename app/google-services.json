@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619826420285",
+    "project_id": "fielder-deacons",
+    "storage_bucket": "fielder-deacons.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619826420285:android:32128322e85f1419156854",
+        "android_client_info": {
+          "package_name": "com.djmakes.prayday"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdRqJ2sTay2YWZEMdHyDo5YOMt2Z2vBzI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
